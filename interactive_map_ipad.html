@@ -364,7 +364,7 @@
     /* 10초 무동작 사용방법 안내: 설명할 부분만 밝게 두고 주변은 회색으로 가림 */
     #guideHl, #guideTip { position: fixed; z-index: 70; pointer-events: none; opacity: 0; visibility: hidden; transition: all .5s; }
     #guideTip { transition-property: top, left, opacity, visibility; }
-    #guideHl { border-radius: 14px; box-shadow: 0 0 0 100vmax rgba(87,83,78,.8), 0 0 0 3px #fff inset; }
+    #guideHl { border-radius: 14px; box-shadow: 0 0 0 200vmax rgba(87,83,78,.8), 0 0 0 3px #fff inset; }
     #guideTip { background: #fff; color: #1c1917; border-radius: 12px; padding: 10px 12px; font-size: 13px; line-height: 1.5; font-weight: 600; box-shadow: 0 6px 24px rgba(0,0,0,.35); }
     body.guide-on #guideHl, body.guide-on #guideTip { opacity: 1; visibility: visible; }
     /* 10초 무동작 시 지도 전체를 덮는 이미지 슬라이드 (움직임이 감지되면 사라짐) */
@@ -524,8 +524,8 @@
     @media (orientation: landscape) {
       body { display: flex; flex-direction: column; min-height: 100dvh; }
       body > .max-w-6xl { margin-top: auto; margin-bottom: auto; width: 100%; max-width: none !important; padding: 8px 16px !important; }
-      header { margin-bottom: 4px !important; }
-      .info-buttons { position: relative; z-index: 2; width: max-content; margin: -50px 56px 6px auto !important; }
+      header { margin-bottom: 18px !important; }
+      .info-buttons { position: relative; z-index: 2; width: max-content; margin: -64px 56px 20px auto !important; }
       .info-btn, .scenic-btn { min-height: 44px; }
       .ticket-btn { min-height: 54px; }
     }
