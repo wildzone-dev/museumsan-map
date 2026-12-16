@@ -522,8 +522,8 @@
     .scenic-pin::after { content: ''; position: absolute; inset: -8px; }
     /* 가로: 좌우 여백 없이 꽉 채우고, 제목과 안내 버튼을 한 줄에 둠 */
     @media (orientation: landscape) {
-      body { display: flex; flex-direction: column; justify-content: center; min-height: 100dvh; }
-      body > .max-w-6xl { width: 100%; max-width: none !important; padding: 8px 16px !important; }
+      body { display: flex; flex-direction: column; min-height: 100dvh; }
+      body > .max-w-6xl { margin-top: auto; margin-bottom: auto; width: 100%; max-width: none !important; padding: 8px 16px !important; }
       header { margin-bottom: 4px !important; }
       .info-buttons { position: relative; z-index: 2; width: max-content; margin: -50px 56px 6px auto !important; }
       .info-btn, .scenic-btn { min-height: 44px; }
